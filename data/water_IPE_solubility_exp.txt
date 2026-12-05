@@ -1,0 +1,7 @@
+# Water + IPE mutual solubility near 298.15 K and 1 atm: mole fraction of WATER in each liquid phase
+# Frere (1949) row converted from Table I end points (0.5 wt% water in IPE; 99.1 wt% water in aqueous phase)
+# source               x_water_IPE_rich  x_water_water_rich
+W-DII_Krupatkin1972    0.021176793       0.99755696
+W-DII2_Donahue1952     0.0333            0.99813
+W-DII3_Wang2011        0.0289            0.998
+Frere1949_TableI       0.027711          0.998401

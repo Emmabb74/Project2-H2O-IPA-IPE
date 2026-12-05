@@ -1,0 +1,6 @@
+# Water + IPE at 298.15 K: values from Aspen binary analyses W-DII-NR (NRTL-PR) and W-DII-C (CPA),
+# vapor-liquid-liquid, as used in WATER-IPE/water_IPE_VLLE.py. Pressures in bar.
+# model  P_IPE_pure  P_water_pure  P_3phase  x_water_IPE_rich  x_water_water_rich  y_water_3phase
+NRTL-PR  0.200662  0.0317191  0.22735  0.0290818  0.997852  0.13926
+CPA      0.195296  0.0317916  0.22696  0.00151    0.997286  0.139618
+# extra NRTL bubble point inside the one-liquid region: x_water=0.02, P=0.220262 bar
